@@ -6,3 +6,9 @@ export type { DemoContentLoadingProps } from './DemoContentLoading';
 export { default as DemoController } from './DemoController';
 export { DemoContainer } from './DemoContainer';
 export type { DemoContainerProps } from './DemoContainer';
+export { DeferredPreview, DeferredPreviewProvider } from './DeferredPreview';
+export type {
+  DeferredPreviewOptions,
+  DeferredPreviewProps,
+  DeferredPreviewProviderProps,
+} from './DeferredPreview';
